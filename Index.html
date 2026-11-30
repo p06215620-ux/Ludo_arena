@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ludo Dash Arena</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #252c40;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffd43b;
+}
+
+.logo span {
+  color: white;
+}
+
+.menu {
+  color: #aab3c8;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 20px 35px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ffd43b;
+}
+
+.hero p {
+  color: #aab3c8;
+  line-height: 1.6;
+}
+
+.game {
+  font-size: 90px;
+  margin: 25px 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: #171e31;
+  border: 1px solid #2c3650;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aab3c8;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.create {
+  background: #ffd43b;
+  color: #111827;
+}
+
+.join {
+  background: #26334d;
+  color: white;
+  border: 1px solid #465575;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #36425d;
+  background: #0c1324;
+  color: white;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.feature {
+  background: #171e31;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  color: #c6cee0;
+}
+
+.feature strong {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #79849c;
+  font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🎲 LUDO <span>DASH ARENA</span></div>
+  <div class="menu">ONLINE GAMING</div>
+</header>
+
+<section class="hero">
+  <h1>Play. Roll. <span>Win!</span></h1>
+  <p>अपने दोस्तों के साथ Ludo खेलो।<br>
+  अपना रूम बनाओ और गेम शुरू करो!</p>
+  <div class="game">🎲</div>
+</section>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🏠 Create Room</h2>
+    <p>अपना गेम रूम बनाओ और दोस्तों को बुलाओ।</p>
+    <button class="create" onclick="createRoom()">
+      CREATE ROOM
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Join Room</h2>
+    <p>दोस्त का Room Code डालकर गेम जॉइन करो।</p>
+    <input type="text" id="roomCode" placeholder="Enter Room Code">
+    <button class="join" onclick="joinRoom()">
+      JOIN ROOM
+    </button>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <strong>🎮</strong>
+      Multiplayer
+    </div>
+
+    <div class="feature">
+      <strong>👥</strong>
+      Play Friends
+    </div>
+
+    <div class="feature">
+      <strong>🔐</strong>
+      Private Rooms
+    </div>
+
+    <div class="feature">
+      <strong>⚡</strong>
+      Fast Gaming
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Ludo Dash Arena<br>
+  Play Fair • Have Fun
+</footer>
+
+<script>
+function createRoom() {
+  alert("Room system जल्द ही शुरू होगा! 🎮");
+}
+
+function joinRoom() {
+  let code = document.getElementById("roomCode").value;
+
+  if (code.trim() === "") {
+    alert("कृपया Room Code डालें!");
+  } else {
+    alert("Room Code: " + code + "\nJoining system जल्द आएगा!");
+  }
+}
+</script>
+
+</body>
+</html>
